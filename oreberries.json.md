@@ -49,7 +49,7 @@
     // For example, 1 means every chunk will have them, 2 means 1/2 of chunks will,
     // 3 means 1/3 of chunks will, etc. Set to 0 to disable generation of this bush.
     // Defaults to 6.
-    "rarity": 0,
+    "rarity": 9,
 
     // The number of oreberry bush clusters per chunk, given that the chunk will contain any.
     // Defaults to 1.
@@ -76,6 +76,34 @@
     // Larger values have lower chances of "large", but also lower chances of "small".
     // Defaults to 12.
     "sizeChance": 12
+  },
+
+  "Uniquium": {
+    "color": "#009900",
+
+    // The above entry mentions using a JSON object for the value of smeltingResult.
+    // Doing so creates a new nugget for the oreberry to smelt into.
+    // This is useful if you have a mod that adds an ingot, but not a corresponding nugget.
+    "smeltingResult": {
+      // The name of the nugget item. Defaults to the ore name followed by "Nugget".
+      "name": "Unique Nugget",
+
+      // The hex color of the nugget item. This works just like the color of oreberries themselves.
+      // Defaults to the oreberry's color value.
+      "color": "#00FF00",
+
+      // A list of ore dictionary names that the oreberries should be registered under.
+      // Defaults to the oreberry's ore dictionary names.
+      "oredictNames": ["nuggetUnique"],
+
+      // A list of items that correspond to the ingot form of this nugget. Options for each:
+      // 1. An ore dictionary key, which will arbitrarily choose the first item with that key.
+      // 2. An item name, specified as modname:itemname, or modname:itemname:metadata.
+      //
+      // Defaults to the ore dictionary key "ingot" followed by the ore name
+      // (with the first letter uppercase and the rest lowercase).
+      "ingotNames": ["firstmod:unique_ingot", "secondmod:ingot:1"]
+    }
   }
 }
 ```
