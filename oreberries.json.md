@@ -108,7 +108,7 @@
 
   // A simple, real example:
   "Osmium": {
-    "color": "#CCEEFF",
+    "color": "#BBEEFF",
     "tooltip": "Heavy and Elemental",
     "smeltingResult": {},
     "maxHeight": 60
