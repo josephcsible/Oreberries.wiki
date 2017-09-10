@@ -104,6 +104,14 @@
       // (with the first letter uppercase and the rest lowercase).
       "ingotNames": ["firstmod:unique_ingot", "secondmod:ingot:1"]
     }
+  },
+
+  // A simple, real example:
+  "Osmium": {
+    "color": "#CCEEFF",
+    "tooltip": "Heavy and Elemental",
+    "smeltingResult": {},
+    "maxHeight": 60
   }
 }
 ```
