@@ -26,7 +26,7 @@
     // 2. An ore dictionary key, which will arbitrarily choose the first item with that key.
     //    This will never be the oreberries themselves, even if they're registered under that key.
     // 3. An item name, specified as modname:itemname, or modname:itemname:metadata.
-    // 4. A JSON object, demonstrated and explained in the osmium entry below.
+    // 4. A JSON object, demonstrated and explained below.
     //
     // Defaults to the ore dictionary key "nugget" followed by the ore name
     // (with the first letter uppercase and the rest lowercase).
@@ -48,7 +48,7 @@
     // The odds against a chunk containing any of these oreberry bushes.
     // For example, 1 means every chunk will have them, 2 means 1/2 of chunks will,
     // 3 means 1/3 of chunks will, etc. Set to 0 to disable generation of this bush.
-    // Defaults to 0.
+    // Defaults to 6.
     "rarity": 0,
 
     // The number of oreberry bush clusters per chunk, given that the chunk will contain any.
