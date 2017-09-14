@@ -18,7 +18,8 @@
     // The text of a tooltip for the oreberry bush and its berries. If not specified, no tooltip is displayed.
     "tooltip": "Good luck obtaining this",
 
-    // A list of ore dictionary names that the oreberries should be registered under. Defaults to "nugget" followed by the ore name (with the first letter uppercase and the rest lowercase).
+    // A list of ore dictionary names that the oreberries should be registered under.
+    // Defaults to a single entry: "nugget" followed by the ore name (with the first letter uppercase and the rest lowercase).
     "oredictNames": ["nuggetUnobtainium", "nuggetOtherUnobtainium"],
 
     // The item that results from smelting oreberries in a furnace. Options:
@@ -75,7 +76,17 @@
     // A value of 12 has the highest chance of a "large" cluster.
     // Larger values have lower chances of "large", but also lower chances of "small".
     // Defaults to 12.
-    "sizeChance": 12
+    "sizeChance": 12,
+
+    // What blocks it's okay for this bush to replace during worldgen.
+    // Note that it's always okay to replace air, as well as any non-full non-unbreakable block.
+    // Defaults to ["minecraft:gravel", "minecraft:stone", "minecraft:sand", "minecraft:water", "minecraft:snow", "minecraft:grass", "minecraft:dirt"].
+    "replaceBlocks": ["minecraft:netherrack"],
+
+    // What dimension IDs to generate this bush in.
+    // 0 is the overworld, -1 is the nether, and 1 is the end.
+    // Defaults to [0].
+    "dimensions": [-1]
   },
 
   "Uniquium": {
