@@ -86,7 +86,13 @@
     // What dimension IDs to generate this bush in.
     // 0 is the overworld, -1 is the nether, and 1 is the end.
     // Defaults to [0].
-    "dimensions": [-1]
+    "dimensions": [-1],
+
+    // The minimum number of oreberries to drop when harvesting an oreberry bush. Defaults to 1.
+    "minDrops": 0,
+
+    // The maximum number of oreberries to drop when harvesting an oreberry bush. Defaults to 3.
+    "maxDrops": 1
   },
 
   "Uniquium": {
